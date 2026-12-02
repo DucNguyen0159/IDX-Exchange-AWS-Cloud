@@ -15,6 +15,7 @@ week-06/               ALB + Auto Scaling load-test report (CPU spike and scale-
 week-07/               Serverless read path: API Gateway → Lambda → DynamoDB (+ SQS/DLQ)
 week-08/               Terraform: Week 5 VPC rebuilt as code (plan / apply / destroy + state)
 week-09/               Containers: PropertyLite on ECS Fargate (Dockerfile, task def, Terraform)
+week-10/               CI/CD: GitHub Actions → ECR/ECS via OIDC (no long-lived AWS keys)
 scripts/
   check_secrets.sh     pre-push safety check
 ```
@@ -34,6 +35,7 @@ A new `week-NN/` folder is added as each week's deliverable is completed.
 | [Week 7](week-07/README.md) | Serverless: API Gateway → Lambda → DynamoDB for property lookup, plus SQS with a dead-letter queue |
 | [Week 8](week-08/README.md) | Infrastructure as Code: recreate the training VPC with Terraform, and why state / drift matter |
 | [Week 9](week-09/README.md) | Containers: Docker image in ECR, PropertyLite on ECS Fargate via Terraform |
+| [Week 10](week-10/README.md) | CI/CD: GitHub Actions deploys PropertyLite to ECS using OIDC instead of access keys |
 
 ## Running PropertyLite locally
 
