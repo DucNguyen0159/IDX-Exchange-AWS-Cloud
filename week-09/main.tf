@@ -47,6 +47,12 @@ resource "aws_security_group" "ecs" {
 
 resource "aws_ecs_cluster" "training" {
   name = "training-cluster"
+
+  # Week 11 dashboards need ECS metrics; Container Insights is off by default.
+  setting {
+    name  = "containerInsights"
+    value = "enabled"
+  }
 }
 
 resource "aws_iam_role" "ecs_execution" {

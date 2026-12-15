@@ -28,5 +28,16 @@ def get_property(listing_id):
         return jsonify(error="not found"), 404
     return jsonify(match)
 
+# Lab 11.1: Fargate has no shell for `stress`; this burns CPU so the CloudWatch alarm can fire.
+@app.route("/stress")
+def stress():
+    import time
+    seconds = min(float(request.args.get("seconds", 8)), 30)
+    end = time.time() + seconds
+    n = 0
+    while time.time() < end:
+        n += 1
+    return jsonify(status="ok", seconds=seconds, loops=n)
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=8080)
