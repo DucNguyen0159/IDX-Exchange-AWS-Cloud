@@ -79,5 +79,3 @@ aws sns delete-topic --topic-arn <topic-arn>
 cd week-09 && terraform destroy   # type yes
 aws ecr delete-repository --repository-name property-api --force
 ```
-
-Keep the Week 10 OIDC role if you will reuse it for the capstone.
