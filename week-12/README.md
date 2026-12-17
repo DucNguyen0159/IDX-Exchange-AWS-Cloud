@@ -1,6 +1,6 @@
 # Week 12 — Capstone
 
-PropertyLite in one Terraform stack: private tasks behind a load balancer, RDS instead of the CSV, deploys only from GitHub Actions. Diagram: [architecture.md](architecture.md).
+PropertyLite in one Terraform stack: private tasks behind a load balancer, RDS instead of the CSV, deploys only from GitHub Actions. Diagram: [architecture.md](architecture.md). Practice exams: [practice-exams.md](practice-exams.md).
 
 ## Talk order
 
