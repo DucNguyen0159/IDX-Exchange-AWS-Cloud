@@ -17,6 +17,7 @@ week-08/               Terraform: Week 5 VPC rebuilt as code (plan / apply / des
 week-09/               Containers: PropertyLite on ECS Fargate (Dockerfile, task def, Terraform)
 week-10/               CI/CD: GitHub Actions → ECR/ECS via OIDC (no long-lived AWS keys)
 week-11/               Observability: CloudWatch dashboard/alarm, cost check, Well-Architected review
+week-12/               Capstone: PropertyLite in one Terraform stack
 scripts/
   check_secrets.sh     pre-push safety check
 ```
@@ -38,6 +39,7 @@ A new `week-NN/` folder is added as each week's deliverable is completed.
 | [Week 9](week-09/README.md) | Containers: Docker image in ECR, PropertyLite on ECS Fargate via Terraform |
 | [Week 10](week-10/README.md) | CI/CD: GitHub Actions deploys PropertyLite to ECS using OIDC instead of access keys |
 | [Week 11](week-11/README.md) | Observability: CloudWatch dashboard + CPU alarm, Cost Explorer, Well-Architected six-pillar review |
+| [Week 12](week-12/README.md) | Capstone: private Fargate tasks, ALB, RDS, Secrets Manager, Actions deploy, CloudWatch, and a timed snapshot restore |
 
 ## Running PropertyLite locally
 
