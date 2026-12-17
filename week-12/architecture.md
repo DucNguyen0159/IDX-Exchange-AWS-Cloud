@@ -1,6 +1,6 @@
 # Week 12 — Architecture
 
-Final PropertyLite stack before any `terraform apply`. Two flows share one VPC: a visitor reads properties through the load balancer, and a push to `main` ships a new image.
+Two flows share one VPC: a visitor reads properties through the load balancer, and a push to `main` ships a new image.
 
 ```mermaid
 flowchart TB

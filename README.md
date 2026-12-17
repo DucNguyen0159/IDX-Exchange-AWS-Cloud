@@ -41,25 +41,13 @@ A new `week-NN/` folder is added as each week's deliverable is completed.
 | [Week 11](week-11/README.md) | Observability: CloudWatch dashboard + CPU alarm, Cost Explorer, Well-Architected six-pillar review |
 | [Week 12](week-12/README.md) | Capstone: private Fargate tasks, ALB, RDS, Secrets Manager, Actions deploy, CloudWatch, and a timed snapshot restore |
 
-## Running PropertyLite locally
+## Running PropertyLite
 
-Developed on Ubuntu 22.04 (WSL) with Python 3.10.
-
-The repo holds code only, so the sample data file is not committed. Create `propertylite/rets_property_sample.csv` with the starter rows from Week 0 of the program handbook, or point `PROPERTY_DATA_PATH` at your own copy.
+The app reads RDS. `load_properties()` queries MySQL, and the sample CSV is not in the repo. The database is in a private subnet, so this laptop cannot open it. Check the running service through the load balancer:
 
 ```bash
-cd propertylite
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python3 app.py
-```
-
-In a second terminal:
-
-```bash
-curl http://localhost:8080/health
-curl http://localhost:8080/properties
-curl http://localhost:8080/properties/R100234
+curl http://<alb-dns>/health
+curl http://<alb-dns>/properties
 ```
 
 ## Safety
